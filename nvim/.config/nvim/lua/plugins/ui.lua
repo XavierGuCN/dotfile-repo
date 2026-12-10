@@ -2,7 +2,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "oasis-desert-local",
+      colorscheme = "tokyonight-storm",
     },
   },
   {
@@ -54,6 +54,8 @@ return {
       }
     end,
   },
+
+  { "mihovilrak/scroll.nvim" },
 
   -- Bufferline Setting
   {
