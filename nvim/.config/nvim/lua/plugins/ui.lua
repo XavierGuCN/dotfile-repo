@@ -55,8 +55,6 @@ return {
     end,
   },
 
-  { "mihovilrak/scroll.nvim" },
-
   -- Bufferline Setting
   {
     "akinsho/bufferline.nvim",
